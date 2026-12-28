@@ -40,7 +40,7 @@ Procure o IP pelo **endereço físico (MAC)**. Os primeiros números indicam o f
 
 1. Baixe o pacote oficial do Google: <https://dl.google.com/android/repository/platform-tools-latest-windows.zip>
 2. Extraia em **`C:\platform-tools`** (ou outro disco, como `D:\platform-tools`).
-3. Copie a pasta **`scripts`** deste repositório para dentro de `C:\platform-tools`.
+3. Baixe este repositório (botão **Code → Download ZIP** no GitHub) e copie as pastas **`scripts`** e **`assets`** para dentro de `C:\platform-tools`.
 
 ## 5. Conectar
 

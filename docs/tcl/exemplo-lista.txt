@@ -1,0 +1,13 @@
+# Exemplo de lista para o desativar-lista.ps1
+# Um pacote por linha. Linhas com # sao ignoradas.
+# Copie para minha-lista.txt, apague o que NAO quer desativar e confira
+# se cada pacote existe na SUA TV (veja o arquivo pacotes-AAAAMMDD.txt).
+com.google.android.tv.bugreportsender
+com.google.android.feedback
+com.google.android.play.games
+com.google.android.marvin.talkback
+com.android.printspooler
+# Descomente so se NAO for Google TV:
+# com.google.android.videos
+# Descomente so se nao usa:
+# com.google.android.youtube.tvmusic

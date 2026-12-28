@@ -1,0 +1,9 @@
+# Nunca versionar: APKs, chaves de assinatura e listas de pacotes pessoais
+*.apk
+*.apks
+*.xapk
+*.idsig
+*.jks
+*.keystore
+pacotes-*.txt
+minha-lista.txt

@@ -1,0 +1,3 @@
+Coloque aqui o APK do YouTube sem anuncios (TizenTube).
+O assistente instala o primeiro .apk que encontrar nesta pasta.
+Baixe em: https://github.com/reisxd/TizenTubeCobalt/releases (arquivo cobalt-arm.apk)

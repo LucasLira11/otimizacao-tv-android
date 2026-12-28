@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>TV mais rápida</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <style>
+  :root{--bg:#fbfaf7;--fg:#1f2328;--mut:#59636e;--card:#fff;--line:#e3e0d8;--acc:#0b6bcb;--code:#f2f0ea}
+  @media (prefers-color-scheme:dark){:root{--bg:#16181c;--fg:#e8e6e1;--mut:#a3a8b0;--card:#1e2126;--line:#30343b;--acc:#6cb2ff;--code:#262a31}}
+  html{background:var(--bg)}
+  body{background:var(--bg);color:var(--fg);font:18px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:820px;margin:0 auto;padding:24px 16px 80px}
+  h1{font-size:1.9em;line-height:1.2;margin:.4em 0 .6em}
+  h2{margin-top:2.2em;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:10px;font-size:1.3em}
+  h3{margin-top:1.6em;font-size:1.12em}
+  a{color:var(--acc)}
+  code{background:var(--code);padding:2px 6px;border-radius:5px;font-size:.88em;word-break:break-word}
+  blockquote{margin:1em 0;padding:10px 16px;background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--fg)}
+  blockquote p{margin:.3em 0}
+  table{border-collapse:collapse;width:100%;margin:1em 0;font-size:.92em;display:block;overflow-x:auto}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--card)}
+  hr{border:none;border-top:1px solid var(--line);margin:2em 0}
+  li{margin:.25em 0}
+  @media print{h2{break-after:avoid}body{font-size:14px}}
+  </style>
+<style>body,p,li,td{hyphens:none;-webkit-hyphens:none}</style>
+</head>
+<body>
+<h1 id="como-deixar-a-sua-tv-mais-rápida-e-sem-propaganda">Como deixar a
+sua TV mais rápida e sem propaganda</h1>
+<p>Tutorial passo a passo. Funciona com <strong>computador
+Windows</strong> ou <strong>Mac</strong>, e com TVs <strong>TCL</strong>
+(Android TV ou Google TV) e outras TVs Android.</p>
+<p>⏱️ <strong>Tempo:</strong> uns 20 minutos.</p>
+<p>✅ <strong>É seguro:</strong> nada é apagado de verdade. Os apps só
+são <strong>desativados</strong> e dá para desfazer tudo (veja o fim
+deste tutorial).</p>
+<p><strong>O que vai mudar na TV:</strong></p>
+<ul>
+<li>⚡ fica mais rápida (menos travamento)</li>
+<li>🧹 apps inúteis e de propaganda desativados</li>
+<li>▶️ <strong>YouTube sem anúncios</strong> (com o logo do
+YouTube)</li>
+<li>🛡️ bloqueio de propagandas e rastreadores</li>
+</ul>
+<p><strong>Você vai precisar de:</strong></p>
+<ul>
+<li>a TV e o controle remoto</li>
+<li>um computador (Windows ou Mac) <strong>ligado no mesmo Wi-Fi da
+TV</strong></li>
+<li>esta pasta, já descompactada no computador</li>
+</ul>
+<hr />
+<h2 id="parte-1--na-tv-com-o-controle">PARTE 1 — Na TV, com o
+controle</h2>
+<h3 id="11-ativar-o-modo-desenvolvedor">1.1 Ativar o "modo
+desenvolvedor"</h3>
+<ol type="1">
+<li>Abra as <strong>Configurações</strong> (ícone de engrenagem ⚙️ no
+canto de cima da tela).</li>
+<li>Vá até a tela <strong>Sobre</strong>:
+<ul>
+<li><strong>Google TV</strong> (tela inicial com abas <em>Para
+você</em>, <em>Filmes</em>, <em>Apps</em>): <strong>Sistema →
+Sobre</strong></li>
+<li><strong>Android TV</strong> (tela inicial com fileiras de apps):
+<strong>Preferências do dispositivo → Sobre</strong></li>
+</ul></li>
+<li>Desça até o item <strong>Build</strong> (pode aparecer como
+<em>"Build do SO Android TV"</em>). Ele costuma ser <strong>o último da
+lista</strong>.</li>
+<li>Com ele selecionado, aperte o botão <strong>OK do controle 7
+vezes</strong>, devagar.</li>
+<li>Vai aparecer: <strong>"Agora você é um desenvolvedor!"</strong>
+🎉</li>
+</ol>
+<blockquote>
+<p>⚠️ Se aparecer uma <strong>tela colorida</strong>, você clicou em
+<strong>"Versão do Android"</strong> por engano. Não estraga nada!
+Aperte <strong>Voltar</strong> e clique no <strong>Build</strong>, que
+fica mais abaixo.</p>
+</blockquote>
+<h3 id="12-ligar-a-depuração-usb">1.2 Ligar a "Depuração USB"</h3>
+<ol type="1">
+<li>Aperte <strong>Voltar</strong> uma vez.</li>
+<li>Agora aparece um item novo: <strong>Opções do
+desenvolvedor</strong>. Entre nele.
+<ul>
+<li>Google TV: <strong>Configurações → Sistema → Opções do
+desenvolvedor</strong></li>
+<li>Android TV: <strong>Configurações → Preferências do dispositivo →
+Opções do desenvolvedor</strong></li>
+</ul></li>
+<li>Ligue <strong>Depuração USB</strong> e confirme com
+<strong>OK</strong>.</li>
+</ol>
+<h3 id="13-anotar-o-número-da-tv-na-rede-ip">1.3 Anotar o número da TV
+na rede (IP)</h3>
+<ol type="1">
+<li>Vá em <strong>Configurações → Rede e Internet</strong>.</li>
+<li>Clique no nome do seu <strong>Wi-Fi</strong> (o que diz
+"Conectado").</li>
+<li>Anote o <strong>Endereço IP</strong>. É algo parecido com
+<code>192.168.0.25</code>.</li>
+</ol>
+<p>📝 Meu IP: ______________________</p>
+<h3 id="14-conferir-a-data-e-hora">1.4 Conferir a data e hora</h3>
+<p>Em <strong>Configurações → Sistema → Data e hora</strong> (no Android
+TV: <strong>Preferências do dispositivo → Data e hora</strong>), veja se
+a data está <strong>certa</strong>. Se não estiver, ligue <strong>"Data
+e hora automáticas"</strong>.</p>
+<blockquote>
+<p>Isso é importante: com a data errada, o YouTube e outros apps
+<strong>não conectam</strong>.</p>
+</blockquote>
+<hr />
+<h2 id="parte-2--no-computador">PARTE 2 — No computador</h2>
+<p>Escolha o seu computador:</p>
+<h3 id="-se-for-windows">🪟 Se for Windows</h3>
+<ol type="1">
+<li>Abra esta pasta e dê <strong>dois cliques</strong> em
+<strong><code>INICIAR-WINDOWS.bat</code></strong>.</li>
+<li>Se aparecer uma tela azul <strong>"O Windows protegeu o
+computador"</strong>: clique em <strong>Mais informações</strong> →
+<strong>Executar assim mesmo</strong>.</li>
+<li>Se aparecer um aviso do <strong>Firewall do Windows</strong> sobre o
+"adb": clique em <strong>Permitir</strong>.</li>
+<li>Uma janela preta vai abrir com o assistente. Vá para a <strong>PARTE
+3</strong>.</li>
+</ol>
+<h3 id="-se-for-mac">🍎 Se for Mac</h3>
+<ol type="1">
+<li>Abra esta pasta no <strong>Finder</strong>.</li>
+<li>Clique com o <strong>botão direito</strong> (ou Control + clique) em
+<strong><code>INICIAR-MAC.command</code></strong> →
+<strong>Abrir</strong> → <strong>Abrir</strong>.</li>
+<li><strong>Se o Mac não deixar abrir</strong> ("não pode ser aberto
+porque é de um desenvolvedor não identificado"):
+<ul>
+<li>Vá em <strong>Ajustes do Sistema → Privacidade e Segurança</strong>,
+desça até o fim e clique em <strong>Abrir Mesmo Assim</strong>.</li>
+<li><strong>Ou</strong>, sem mexer em ajuste nenhum: abra o app
+<strong>Terminal</strong> (aperte ⌘ Espaço e digite <em>Terminal</em>),
+digite <code>bash </code> (com um espaço no fim),
+<strong>arraste</strong> o arquivo <code>INICIAR-MAC.command</code> para
+dentro da janela do Terminal e aperte <strong>Enter</strong>.</li>
+</ul></li>
+<li>Se aparecer <strong>"Permitir que o Terminal encontre dispositivos
+na rede local?"</strong>: clique em <strong>Permitir</strong>. (Sem isso
+o computador não acha a TV.)</li>
+<li>Vá para a <strong>PARTE 3</strong>.</li>
+</ol>
+<hr />
+<h2 id="parte-3--seguir-o-assistente">PARTE 3 — Seguir o assistente</h2>
+<p>O assistente faz tudo sozinho e só pergunta o necessário. Responda
+digitando <strong><code>s</code></strong> (sim) ou
+<strong><code>n</code></strong> (não) e apertando
+<strong>Enter</strong>.</p>
+<ol type="1">
+<li><strong>Digite o IP da TV</strong> que você anotou e aperte
+Enter.</li>
+<li>👀 <strong>OLHE A TV!</strong> Vai aparecer <strong>"Permitir
+depuração USB?"</strong>. Use o controle para <strong>marcar "Sempre
+permitir deste computador"</strong> e aperte <strong>OK</strong>.</li>
+<li>Depois ele vai, um passo de cada vez:</li>
+</ol>
+<table>
+<thead>
+<tr class="header">
+<th>Passo</th>
+<th>O que ele faz</th>
+<th>Você responde</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Conhecer a TV</td>
+<td>Mostra o modelo e salva um <strong>backup</strong> da lista de
+apps</td>
+<td>nada</td>
+</tr>
+<tr class="even">
+<td>Data e hora</td>
+<td>Corrige se estiver errada</td>
+<td>nada</td>
+</tr>
+<tr class="odd">
+<td>Animações</td>
+<td>Deixa a TV mais rápida</td>
+<td>nada</td>
+</tr>
+<tr class="even">
+<td>Apps inúteis</td>
+<td>Mostra a lista de apps que ninguém usa (relatórios, jogos,
+impressão, rastreamento)</td>
+<td><strong>s</strong> para desativar</td>
+</tr>
+<tr class="odd">
+<td>Streaming</td>
+<td>Pergunta <strong>"Você usa o Netflix?"</strong>, <strong>"Você usa o
+Globoplay?"</strong>...</td>
+<td><strong>s</strong> se usa (fica), <strong>n</strong> se não usa (é
+desativado)</td>
+</tr>
+<tr class="even">
+<td>YouTube sem anúncios</td>
+<td>Instala o YouTube sem propaganda</td>
+<td><strong>s</strong></td>
+</tr>
+<tr class="odd">
+<td>Bloqueio de propaganda</td>
+<td>Ativa o AdGuard e <strong>testa a internet</strong>. Se der
+problema, ele desliga sozinho</td>
+<td><strong>s</strong></td>
+</tr>
+<tr class="even">
+<td>Reiniciar</td>
+<td>Reinicia a TV</td>
+<td>nada</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Se ele disser <strong>"Não conectou"</strong>: confira se a TV está
+ligada, se o IP está certo e se o computador está no mesmo Wi-Fi.
+Responda <strong>s</strong> para tentar de novo.</p>
+</blockquote>
+<hr />
+<h2 id="parte-4--depois-que-a-tv-reiniciar-com-o-controle">PARTE 4 —
+Depois que a TV reiniciar (com o controle)</h2>
+<ol type="1">
+<li><strong>Abra o app TizenTube</strong> (ele aparece com o logo do
+YouTube) e <strong>entre na sua conta</strong>.
+<ul>
+<li>Na TV vai aparecer um <strong>código</strong>. No celular, abra
+<strong>yt.be/activate</strong> e digite o código.</li>
+</ul></li>
+<li><strong>Só no Google TV — tela inicial mais limpa e rápida:</strong>
+<strong>Configurações → Contas e login →</strong> sua conta → ligue
+<strong>"Modo somente apps"</strong>. (Tira as sugestões e propagandas
+da tela inicial. Dá para desligar depois.)</li>
+<li><strong>Por segurança</strong>, desligue a <strong>Depuração
+USB</strong>: <strong>Opções do desenvolvedor → Depuração USB →
+desligar.</strong></li>
+</ol>
+<p><strong>Pronto! 🎉</strong></p>
+<h3 id="dicas-para-a-tv-continuar-rápida">Dicas para a TV continuar
+rápida</h3>
+<ul>
+<li><strong>Reinicie a TV 1 vez por semana</strong> (ou tire da tomada
+por 30 segundos). Muitas TVs só "dormem" quando você desliga no
+controle.</li>
+<li>Mantenha os apps atualizados: <strong>Play Store → seu perfil →
+Gerenciar apps → Atualizar tudo</strong>.</li>
+<li>Desinstale apps que você não usa. Pouco espaço livre deixa a TV
+lenta.</li>
+</ul>
+<hr />
+<h2 id="deu-problema">Deu problema?</h2>
+<table>
+<thead>
+<tr class="header">
+<th>O que aconteceu</th>
+<th>O que fazer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>O YouTube (TizenTube) mostra <strong>"Can't connect right
+now"</strong> ou <strong>"JSDelivr is not reachable"</strong></td>
+<td>Quase sempre é a <strong>data da TV errada</strong>. Acerte em
+Configurações → Sistema → Data e hora. Se continuar, rode o assistente
+de novo e responda <strong>n</strong> no bloqueio de propaganda</td>
+</tr>
+<tr class="even">
+<td>O aviso <strong>"Permitir depuração USB?"</strong> não apareceu na
+TV</td>
+<td>Aperte <strong>Home</strong> no controle e rode o assistente de
+novo. Ou desligue e ligue a Depuração USB</td>
+</tr>
+<tr class="odd">
+<td>"Não conectou"</td>
+<td>TV ligada? IP certo? Mesmo Wi-Fi? No Mac: Ajustes do Sistema →
+Privacidade e Segurança → <strong>Rede Local</strong> → Terminal
+<strong>ligado</strong></td>
+</tr>
+<tr class="even">
+<td>Algum app parou de funcionar</td>
+<td>Desfaça (abaixo)</td>
+</tr>
+<tr class="odd">
+<td>O assistente disse que a TV <strong>não roda o APK</strong></td>
+<td>A TV é de outro tipo (arm64). Baixe a versão "arm64" em
+github.com/reisxd/TizenTubeCobalt/releases e instale com o assistente
+(coloque o arquivo na pasta <code>apk</code>)</td>
+</tr>
+</tbody>
+</table>
+<p>📄 O assistente salva um <strong>relatório</strong> nesta pasta
+(<code>relatorio-....txt</code>). Se precisar de ajuda, mande esse
+arquivo para quem está te ajudando.</p>
+<hr />
+<h2 id="desfazer-tudo">Desfazer tudo</h2>
+<p>O assistente salvou um backup na pasta
+<strong><code>backup</code></strong>. Antes de desfazer, a TV precisa
+estar com a <strong>Depuração USB ligada</strong> e conectada:</p>
+<ul>
+<li><strong>Windows:</strong>
+<code>powershell -ExecutionPolicy Bypass -File .\scripts\conectar.ps1 -Ip IP-DA-TV</code></li>
+<li><strong>Mac:</strong>
+<code>bash scripts-mac/conectar.sh IP-DA-TV</code></li>
+</ul>
+<p>Depois:</p>
+<ul>
+<li><strong>Windows:</strong> abra o PowerShell nesta pasta e rode:
+<code>powershell -ExecutionPolicy Bypass -File .\scripts\restaurar.ps1 -Backup .\backup\NOME-DO-ARQUIVO.txt</code></li>
+<li><strong>Mac:</strong> no Terminal, nesta pasta:
+<code>bash scripts-mac/restaurar.sh backup/NOME-DO-ARQUIVO.txt</code></li>
+</ul>
+<p>Ele pergunta, app por app, quais você quer
+<strong>reativar</strong>.</p>
+<p><strong>Último recurso:</strong> a restauração de fábrica da TV
+(Configurações → Sistema → Redefinir) volta tudo como saiu da loja, mas
+apaga contas e apps instalados.</p>
+</body>
+</html>

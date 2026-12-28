@@ -16,7 +16,16 @@ Guias passo a passo e scripts de PowerShell para deixar **TV Boxes e Smart TVs c
 - 🛡️ Bloquear anúncios e rastreadores por DNS (AdGuard)
 - 🖼️ Protetor de tela com fotos bonitas e papéis de parede escuros
 
-## Por onde começar
+## 🚀 Jeito mais fácil (para qualquer pessoa)
+
+Abra o **[COMECE-AQUI](COMECE-AQUI.md)** (ou o `COMECE-AQUI.html` no navegador) e siga. Um **assistente guiado** faz tudo com perguntas de sim/não:
+
+- **Windows:** dois cliques em `INICIAR-WINDOWS.bat`
+- **Mac:** botão direito em `INICIAR-MAC.command` → Abrir
+
+Ele baixa o ADB sozinho, corrige a data da TV, acelera as animações, desativa apps inúteis (perguntando), instala o YouTube sem anúncios (se o APK estiver na pasta `apk/`), ativa o AdGuard DNS testando a internet e salva backup + relatório.
+
+## Por onde começar (modo manual, passo a passo)
 
 1. **[Preparar o PC e conectar o ADB](docs/00-preparar-pc-e-adb.md)** — vale para qualquer aparelho.
 2. Siga o guia do seu aparelho (tabela acima).
@@ -34,7 +43,12 @@ docs/                     Guias em português
   00-preparar-pc-e-adb.md
   mibox3/                 Guia da Mi Box 3
   tcl/                    Guia das TVs TCL
+COMECE-AQUI.md / .html    Tutorial simples para leigos (Windows e Mac)
+INICIAR-WINDOWS.bat       Assistente guiado (Windows)
+INICIAR-MAC.command       Assistente guiado (Mac)
+apk/                      Coloque aqui o APK do TizenTube (nao vai para o Git)
 scripts/                  Scripts de PowerShell (Windows)
+scripts-mac/              Os mesmos scripts para macOS (bash)
 assets/banners/           Banner e ícone do YouTube para o launcher
 assets/papeis-de-parede/  5 papéis de parede escuros (1920x1080)
 ferramentas/              Script para aplicar o banner num APK (Linux/WSL)

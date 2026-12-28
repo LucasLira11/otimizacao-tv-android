@@ -7,3 +7,5 @@
 *.keystore
 pacotes-*.txt
 minha-lista.txt
+backup/
+relatorio-*.txt
